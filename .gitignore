@@ -1,0 +1,29 @@
+# secrets / local config
+.env
+*.env.local
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+# node
+node_modules/
+frontend/dist/
+# runtime data (downloaded/generated; reproducible with the scripts)
+data/raw/*
+data/processed/*
+data/boundaries/*
+data/models/*
+data/cache/*
+data/uploads/*
+!data/**/.gitkeep
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

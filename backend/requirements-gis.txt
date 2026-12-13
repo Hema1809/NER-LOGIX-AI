@@ -1,0 +1,8 @@
+# OPTIONAL heavy GIS stack. Only needed by the offline data-processing scripts
+# (scripts/ingest_osm_osmnx.py, scripts/process_dem.py, scripts/ingest_boundaries.py).
+# The API server itself does NOT need these. On Windows, prefer installing from wheels:
+#   pip install -r requirements-gis.txt
+shapely>=2.0
+geopandas>=0.14
+osmnx>=1.9
+rasterio>=1.3
